@@ -1,0 +1,45 @@
+# ==========================================
+# 1. SEGREDOS E CHAVES DE API (CRÍTICO)
+# ==========================================
+.streamlit/secrets.toml
+.env
+*.env
+
+# ==========================================
+# 2. BANCOS DE DADOS LOCAIS E TELEMETRIA
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+
+# ==========================================
+# 3. CACHE E COMPILADOS DO PYTHON (Visto no seu tree.txt)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# ==========================================
+# 4. AMBIENTES VIRTUAIS
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# 5. ARQUIVOS TEMPORÁRIOS DE EXPORTAÇÃO / TESTES
+# ==========================================
+*.xlsx
+*.pdf
+tree.txt
+
+# ==========================================
+# 6. SISTEMA OPERACIONAL E EDITORES
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
