@@ -473,9 +473,12 @@ with aba_resultados:
             col_x, col_p = st.columns(2)
 
             excel_bytes = gerar_excel_contagem_bytes(meta, res)
+
             pdf_bytes = gerar_pdf_apf_bytes(
-                meta, res, parecer_ia=st.session_state.get("ultima_auditoria_ia", ""), fases=fases_projeto
+                meta, res, parecer_ia=st.session_state.get("ultima_auditoria_ia", "").replace("*", ""), fases=fases_projeto
             )
+
+
             slug = meta["projeto"].lower().replace(" ", "_")
 
             with col_x:
